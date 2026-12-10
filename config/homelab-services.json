@@ -62,13 +62,5 @@
     "matches": ["glances"],
     "href": "http://homelab:61208",
     "showOnHub": false
-  },
-  {
-    "id": "valheim",
-    "name": "Valheim Server",
-    "role": "Pelipalvelin",
-    "matches": ["valheim-server"],
-    "href": "http://homelab:2456",
-    "showOnHub": false
   }
 ]
