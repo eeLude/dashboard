@@ -43,8 +43,24 @@
     "id": "homepage",
     "name": "Homepage",
     "role": "Kojelauta",
-    "matches": ["dashboard"],
+    "matches": ["homepage", "dashboard"],
     "href": "http://homelab:3000",
+    "showOnHub": false
+  },
+  {
+    "id": "homarr",
+    "name": "Homarr",
+    "role": "Kojelauta v2",
+    "matches": ["homarr"],
+    "href": "http://homelab:7575",
+    "showOnHub": false
+  },
+  {
+    "id": "glances",
+    "name": "Glances",
+    "role": "Laitteistovalvonta",
+    "matches": ["glances"],
+    "href": "http://homelab:61208",
     "showOnHub": false
   },
   {
